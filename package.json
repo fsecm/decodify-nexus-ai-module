@@ -1,0 +1,13 @@
+{
+  "name": "decodify-nexus-ai-module",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "NEXUS AI hint system, level facts and run analytics for Team ROOTx's Decodify game.",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
